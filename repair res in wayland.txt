@@ -2,4 +2,4 @@ cd /sys/class/drm
 ls
 cat card1-DP-1
 nano /etc/default/grub
-#add behind splash video=DP-1:2560x1440@60
+#add behind splash video=DP-1:2560x1080@70
